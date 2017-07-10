@@ -52,3 +52,18 @@ The `interactive_marker` tag can be used to add 3D interactive objects, the `obj
             <property name="mesh" value=""/>
         </object>
     </interactive_marker>
+
+### interactive_markers_sequence
+
+The `interactive_markers_sequence` tag can be used to add a sequence of 3D interactive objects, the GUI exposes the same methods of the classical interactive_markers. Different object can be used to create a repeated sequence.
+
+    <interactive_markers_sequence>
+        <interactive_marker name="im_s">
+            <object name="object_1">
+            ...
+            </object>
+            <object name="object_2">
+            ...
+            </object>
+        </interactive_marker>
+    </interactive_markers_sequence>
