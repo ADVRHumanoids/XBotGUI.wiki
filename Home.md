@@ -36,7 +36,12 @@ The `module` tag is used to add additional commands to the module defined in the
         <command type="object_pose" topic="manipulation_plugin_object_pose" interactive_marker="valve"/>
     </module>
 
-Until now, only the `object_pose` type of additional command is supported
+    <module name="chengxu_walking">
+        <command type="goal" topic="chengxu_walking_goal"/>
+        <command type="object_sequence" topic="chengxu_walking_sequence" interactive_markers_sequence="feet"/>
+    </module>
+
+Until now, only the `object_pose`, `object_sequence` and `goal` custom additional commands are supported.
 
 ### interactive_markers
 
