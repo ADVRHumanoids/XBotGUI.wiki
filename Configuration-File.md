@@ -41,7 +41,11 @@ The `module` tag is used to add additional commands to the module defined in the
         <command type="object_sequence" topic="chengxu_walking_sequence" interactive_markers_sequence="feet"/>
     </module>
 
-Until now, only the `object_pose`, `object_sequence` and `goal` custom additional commands are supported.
+    <module name="DebrisRemovalTask">
+        <command type="cmd_service" name="homing_success"/>
+    </module>
+
+Until now, only the `object_pose`, `object_sequence`, `goal` and `cmd_service` custom additional commands are supported.
 
 `object_pose` is coupled to a `interactive_marker`.
 
