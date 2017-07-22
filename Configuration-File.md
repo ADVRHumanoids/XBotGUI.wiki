@@ -32,24 +32,26 @@ The `display` tag is used to add RViz displays to the render and to add the togg
 
 The `module` tag is used to add additional commands to the module defined in the yaml configuration file passed to the XBotGUI when launching it.
 
-    <module name="ManipulationPlugin">
-        <command type="object_pose" topic="manipulation_plugin_object_pose" interactive_marker="valve"/>
+    <module name="MYPlugin">
+        <command_block>
+            <command type="object_pose" topic="MYPlugin_object_pose" interactive_marker="valve"/>
+            <command type="goal" topic="MYPlugin_goal"/>
+            <command type="object_sequence" topic="MYPlugin_sequence" interactive_markers_sequence="feet"/>
+        </command_block>
+        <command_block>
+            <command type="cmd_service" name="MYPlugin_success"/>
+            <command type="string" topic="hand_selection" name="MYPlugin_cmd"/>
+        </command_block>
     </module>
 
-    <module name="chengxu_walking">
-        <command type="goal" topic="chengxu_walking_goal"/>
-        <command type="object_sequence" topic="chengxu_walking_sequence" interactive_markers_sequence="feet"/>
-    </module>
+Commands can be in command blocks (at least one is needed) to graphically grouped.
 
-    <module name="DebrisRemovalTask">
-        <command type="cmd_service" name="homing_success"/>
-    </module>
-
-Until now, only the `object_pose`, `object_sequence`, `goal` and `cmd_service` custom additional commands are supported.
-
-`object_pose` is coupled to a `interactive_marker`.
-
-`object_sequence` is coupled to a `interactive_markers_sequence`.
+Supported commands:
+- `goal`
+- `string`
+- `cmd_service`
+- `object_pose`, coupled to a `interactive_marker`.
+- `object_sequence`, coupled to a `interactive_markers_sequence`.
 
 ### interactive_markers
 
