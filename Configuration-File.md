@@ -60,6 +60,17 @@ Supported commands:
 - `object_pose`, coupled to a `interactive_marker`.
 - `object_sequence`, coupled to a `interactive_markers_sequence`.
 
+### utilities
+
+The `interactive_marker` tag can be used to load utilities in the GUI.
+
+    <utils>
+        <util name="trajectory_utils"/>
+    </utils>
+
+Supported utilities:
+- `trajectory_utils`
+
 ### interactive_markers
 
 The `interactive_marker` tag can be used to add 3D interactive objects, the `object_pose` command is linked to a interactive_marker server (they must have the same name). Different `object` can be defined in the `interactive_marker` tag.
