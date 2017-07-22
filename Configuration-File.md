@@ -62,7 +62,7 @@ Supported commands:
 
 ### utilities
 
-The `interactive_marker` tag can be used to load utilities in the GUI.
+The `utils` tag can be used to load utilities in the GUI.
 
     <utils>
         <util name="trajectory_utils"/>
