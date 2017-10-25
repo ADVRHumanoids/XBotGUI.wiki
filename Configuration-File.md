@@ -88,7 +88,7 @@ The `interactive_marker` tag can be used to add 3D interactive objects, the `obj
 
 ### interactive_markers_sequence
 
-The `interactive_markers_sequence` tag can be used to add a sequence of 3D interactive objects, the GUI exposes the same methods of the classical interactive_markers. Different object can be used to create a repeated sequence.
+The `interactive_markers_sequence` tag can be used to add a sequence of 3D interactive objects, the GUI exposes the same methods of the classical interactive_markers. Different object can be used to create a repeated sequence (e.g. left foot, right foot, left foot, right foot ...).
 
     <interactive_markers_sequence>
         <interactive_marker name="im_s">
