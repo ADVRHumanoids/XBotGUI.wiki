@@ -56,6 +56,7 @@ Commands can be in command blocks (at least one is needed) to be graphically gro
 Supported commands:
 - `goal`
 - `string`
+- `click`
 - `cmd_service`
 - `object_pose`, coupled to a `interactive_marker`.
 - `object_sequence`, coupled to a `interactive_markers_sequence`.
