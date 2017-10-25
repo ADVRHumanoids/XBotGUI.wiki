@@ -30,7 +30,7 @@ The `display` tag is used to add RViz displays to the render and to add the togg
 
 ### modules
 
-The `module` tag is used to define module dependencies and add additional commands to the module defined in the yaml configuration file passed to the XBotGUI when launching it.
+The `module` tag is used to define module dependencies and add additional commands to the modules. The enabled modules are read from the yaml configuration file passed when XBotGUI is launched.
 
     <module name="MYPlugin">
         <dependencies>
@@ -51,7 +51,7 @@ The `module` tag is used to define module dependencies and add additional comman
 
 The plugins in the dependencies tag will be started before the user plugin in the same order of the configuration file.
 
-Commands can be in command blocks (at least one is needed) to graphically grouped.
+Commands can be in command blocks (at least one is needed) to be graphically grouped.
 
 Supported commands:
 - `goal`
