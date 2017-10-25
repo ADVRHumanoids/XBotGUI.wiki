@@ -57,6 +57,7 @@ Supported commands:
 - `goal`
 - `string`
 - `click`
+- `gaze`
 - `cmd_service`
 - `object_pose`, coupled to a `interactive_marker`.
 - `object_sequence`, coupled to a `interactive_markers_sequence`.
